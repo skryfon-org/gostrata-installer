@@ -8,7 +8,7 @@ const { Readable } = require('node:stream')
 const { pipeline } = require('node:stream/promises')
 
 const REPO = 'skryfon-org/gostrata'
-const MIN_GO = [1, 22]
+const MIN_GO = [1, 23]
 const IS_WIN = process.platform === 'win32'
 const GOOS = { win32: 'windows', darwin: 'darwin', linux: 'linux' }[process.platform]
 const GOARCH = { x64: 'amd64', arm64: 'arm64' }[process.arch]
